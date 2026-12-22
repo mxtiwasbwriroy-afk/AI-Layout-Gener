@@ -1,0 +1,12 @@
+
+{
+  "geode": "v6.0.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "matias.epiclayoutgenerator",
+  "name": "Epic Layout Generator",
+  "version": "v1.0.0",
+  "developer": "Matias",
+  "description": "Genera layouts aleatorios para Geometry Dash."
+}
